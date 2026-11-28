@@ -13,7 +13,7 @@ const DATA = {
     "DevOps Engineer with 1 year of experience in AWS cloud server management and Linux administration, certified as a Red Hat Certified System Administrator (RHCSA). I have also worked with the State Cyber Police, Madhya Pradesh, on cyber forensics and cyber security, also work on cloud (openstack). I'm looking for a DevOps role where I can build secure, automated and scalable infrastructure.",
   info: [
     ["Name", "Naresh Nagar"],
-    ["Location", "Bengalore, India"],
+    ["Location", "Bengalore" , "India"],
     ["Email", "nagarnaresh2422@gmail.com"],
     ["Degree", "Bachelor of Computer Application"],
     ["Availability", "Open to internships / jobs"],
@@ -85,7 +85,7 @@ const DATA = {
   type: "job",
   title: "DevOps Engineer",
   org: "ITE Infotech Pvt. Ltd.",
-  date: "Oct 2025 - Present",
+  date: "July 2025 - Present",
   description:
     "Working on DevOps and infrastructure operations, including Linux server administration, server provisioning, and OpenStack-related setup and configuration. Gaining practical experience in automation, infrastructure management, and backup operations.",
   points: [
